@@ -2,7 +2,7 @@
 
 Gateway de chat em NestJS, organizado em Clean Architecture, que entrega as
 mensagens e a resposta do assistente aos clientes por **Server-Sent Events (SSE)**.
-É o backend do [chat-sse-demo-app](../chat-sse-demo-app).
+É o backend do [chat-sse-demo-app](https://github.com/dev-raul/chat-sse-demo-app).
 
 ## Como rodar
 
